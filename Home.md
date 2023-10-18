@@ -2,7 +2,7 @@
 
 ## Layanan yang baru di install
 
-### Installation Ubuntu Server
+### ## Installation Ubuntu Server
 ### Create Web Server
 ### Installation Apache2
 ### Installation SSH Server
