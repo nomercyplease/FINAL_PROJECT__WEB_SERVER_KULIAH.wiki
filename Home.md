@@ -3,7 +3,7 @@ Welcome to the FINAL_PROJECT__WEB_SERVER_KULIAH wiki!
 # Create Web Server
 # Installation Apache2
 ## Installation SSH Server
-Installation PHP
+### Installation PHP
 Database Mariadb
 Installation Mysql Secure
 CMS Wordpress
