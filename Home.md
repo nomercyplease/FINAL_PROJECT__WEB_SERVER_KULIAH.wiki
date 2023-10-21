@@ -10,3 +10,4 @@
 ### Database Mariadb
 ### Installation Mysql Secure
 ### CMS Wordpress
+### Membuat WEB tentang berita bola menggunakan Wordpress
