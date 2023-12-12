@@ -10,4 +10,7 @@
 ### Database Mariadb
 ### Installation Mysql Secure
 ### CMS Wordpress
-### Membuat WEB tentang berita bola menggunakan Wordpress
+### Untuk Langkah - langkah dapat di cek melalui link : https://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tchttps://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tc#1-overview
+### Membuat Web server tentang berita bola menggunakan Wordpress
+### Pasang Domain
+## Untuk Domain dapat didapatkan di link : https://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tchttps://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tc#1-overview
