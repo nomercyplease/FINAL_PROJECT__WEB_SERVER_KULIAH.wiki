@@ -22,3 +22,4 @@
 ## Menambah config.php file
 ### define ('WP_HOME','domainmu.com');
 ### define ('WP_SITEURL','domainmu.com');
+![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/17fd0452-f864-4526-883c-72e1df63d0e9)
