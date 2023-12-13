@@ -3,6 +3,7 @@
 # **_Layanan yang baru di install_**
 
 ## Installation Ubuntu Server
+ndasdo
 ## Create Web Server
 ## Installation Apache2
 ## Installation SSH Server
