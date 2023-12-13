@@ -26,8 +26,9 @@ WordPress adalah CMS (Content Management System) yang populer dan open-source. C
 ### SSL link : https://ubuntu.com/server/docs/security-certificates
 ## Menginstall Cloudflare di Ubuntu
 ## Membuat tunnels di cloudflare 
+Cloudflare Tunneling merujuk pada layanan yang disediakan oleh Cloudflare untuk menyediakan konektivitas yang aman dan andal antara server web atau aplikasi dan jaringan Cloudflare. Fitur ini dikenal dengan nama "Argo Tunnel".
 ### link : https://somnathr.com/blog/install_cloudflared/
-## Menambah config.php file
+## Menambah di config.php file
 define ('WP_HOME','domainmu.com');
 define ('WP_SITEURL','domainmu.com');
 
