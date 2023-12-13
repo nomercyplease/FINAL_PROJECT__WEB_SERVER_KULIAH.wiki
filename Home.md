@@ -33,3 +33,7 @@ WordPress adalah CMS (Content Management System) yang populer dan open-source. C
 
 ### Tampilan Web 
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/17fd0452-f864-4526-883c-72e1df63d0e9)
+![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/c0e3f112-a270-4e59-9f4e-8e74f76f25ac)
+![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/86508807-4a42-4dac-86bd-ad518dff2825)
+
+
