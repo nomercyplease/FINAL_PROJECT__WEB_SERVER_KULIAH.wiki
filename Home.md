@@ -3,14 +3,21 @@
 # **_Layanan yang baru di install_**
 
 ## Installation Ubuntu Server
-ndasdo
+Pengertian install web server dengan Ubuntu" secara umum merujuk pada proses menginstal perangkat lunak server web di sistem operasi Ubuntu. Web server adalah perangkat lunak yang bertanggung jawab untuk menangani permintaan HTTP dari klien (seperti browser web) dan mengirimkan halaman web yang diminta ke klien tersebut. Ubuntu adalah sistem operasi berbasis Linux yang sering digunakan sebagai platform server.
 ## Create Web Server
+Web server adalah perangkat keras atau perangkat lunak yang menyediakan layanan hosting untuk situs web atau aplikasi web. Perangkat keras web server dapat berupa komputer fisik atau server yang diakses melalui internet, sementara perangkat lunak web server adalah aplikasi yang berjalan di server untuk menangani permintaan HTTP (Hypertext Transfer Protocol) dari klien, seperti browser web, dan memberikan respons dengan mengirimkan halaman web yang diminta.
 ## Installation Apache2
+Instalasi Apache2 pada Ubuntu adalah langkah-langkah untuk menginstal server web Apache versi 2, yang merupakan salah satu server web open source yang paling populer dan banyak digunakan di dunia. Apache2 umumnya digunakan untuk menjalankan situs web statis dan dinamis.
 ## Installation SSH Server
+SSH (Secure Shell) adalah protokol jaringan yang memungkinkan pertukaran data yang aman melalui saluran terenkripsi antara dua perangkat. Selain itu, "SSH Server" merujuk pada perangkat lunak server yang mendukung protokol SSH dan memungkinkan akses aman dari jarak jauh ke sistem atau mesin tersebut.
 ## Installation PHP
+Instalasi PHP pada Ubuntu melibatkan langkah-langkah untuk menginstal interpreter PHP dan modul-modul pendukungnya, sehingga Anda dapat menjalankan skrip PHP di server web seperti Apache. PHP adalah bahasa pemrograman server-side yang sering digunakan untuk mengembangkan situs web dinamis.
 ## Database Mariadb
+MariaDB adalah sistem manajemen basis data (Database Management System - DBMS) yang bersifat open source, berkembang sebagai cabang dari proyek MySQL. MariaDB dirancang sebagai pengganti MySQL setelah akuisisi MySQL oleh Oracle Corporation pada tahun 2009. MariaDB dikembangkan oleh komunitas open source dan dikembangkan secara independen dari MySQL
 ## Installation Mysql Secure
+MySQL Secure dapat merujuk pada beberapa hal, tergantung pada konteksnya. Secara umum, ini bisa merujuk pada tindakan atau proses untuk mengamankan instalasi MySQL database server, yang melibatkan mengatur konfigurasi, hak akses, dan mengimplementasikan praktik keamanan terbaik untuk melindungi data dan server.
 ## CMS Wordpress
+WordPress adalah CMS (Content Management System) yang populer dan open-source. CMS adalah perangkat lunak yang memungkinkan pengguna untuk membuat, mengelola, dan memperbarui konten pada situs web tanpa perlu memiliki pengetahuan mendalam tentang pengembangan web atau pemrograman. WordPress secara khusus dikembangkan untuk menyederhanakan proses pembuatan dan pemeliharaan situs web.
 ### Untuk Langkah - langkah dapat di cek melalui link : https://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tchttps://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tc#1-overview
 ## Membuat Web server tentang berita bola menggunakan Wordpress
 ## Pasang Domain
