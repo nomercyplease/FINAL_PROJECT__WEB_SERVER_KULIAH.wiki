@@ -30,16 +30,16 @@ WordPress adalah CMS (Content Management System) yang populer dan open-source. C
 Cloudflare Tunneling merujuk pada layanan yang disediakan oleh Cloudflare untuk menyediakan konektivitas yang aman dan andal antara server web atau aplikasi dan jaringan Cloudflare. Fitur ini dikenal dengan nama "Argo Tunnel".
 link : https://somnathr.com/blog/install_cloudflared/
 ## Menambah antisipasi serangan DDoS 
-## Menambah di config.php file
+## Menambah di config.php file jika asset tidak terupload secara sempurna
 define ('WP_HOME','domainmu.com');
 define ('WP_SITEURL','domainmu.com');
 
 ### Tampilan Web 
 Untuk tampilan home berisi berita - berita ter update
-![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/17fd0452-f864-4526-883c-72e1df63d0e9)
+![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/75fa1219-2fb2-49ce-bcda-6309a5c29d25)
 Untuk tampilan List Players berisi pemain - pemain yang ada di klub
-![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/c0e3f112-a270-4e59-9f4e-8e74f76f25ac)
+![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/42809307-750b-49a8-bab1-9e306245fd4c)
 Untuk tampilan fixture berisi match yang pernah atau akan ada
-![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/86508807-4a42-4dac-86bd-ad518dff2825)
+![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/70bccfb2-98e4-4be3-b56d-bfea0a36051c)
 
 
