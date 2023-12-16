@@ -1,6 +1,6 @@
 # **_Welcome to the FINAL PROJECT WEB DAN SISTEM PERTAHANAN JARINGAN SERVER KULIAH_**
 
-# **_Layanan yang baru di install_**
+# **_Layanan yang disediakan_**
 
 ## Installation Ubuntu Server
 Pengertian install web server dengan Ubuntu" secara umum merujuk pada proses menginstal perangkat lunak server web di sistem operasi Ubuntu. Web server adalah perangkat lunak yang bertanggung jawab untuk menangani permintaan HTTP dari klien (seperti browser web) dan mengirimkan halaman web yang diminta ke klien tersebut. Ubuntu adalah sistem operasi berbasis Linux yang sering digunakan sebagai platform server.
