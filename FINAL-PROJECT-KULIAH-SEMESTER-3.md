@@ -19,15 +19,17 @@ MySQL Secure dapat merujuk pada beberapa hal, tergantung pada konteksnya. Secara
 ## CMS Wordpress
 WordPress adalah CMS (Content Management System) yang populer dan open-source. CMS adalah perangkat lunak yang memungkinkan pengguna untuk membuat, mengelola, dan memperbarui konten pada situs web tanpa perlu memiliki pengetahuan mendalam tentang pengembangan web atau pemrograman. WordPress secara khusus dikembangkan untuk menyederhanakan proses pembuatan dan pemeliharaan situs web.
 ### Untuk Langkah - langkah dapat di cek melalui link : https://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tchttps://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tc#1-overview
-## Membuat Web server tentang berita bola menggunakan Wordpress
+## Membuat Web server tentang berita ter update klub Bayern Munich
 ## Pasang Domain
 ### Untuk Domain dapat didapatkan di link : https://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tchttps://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tc#1-overview
 ## Memasang SSL 
-### SSL link : https://ubuntu.com/server/docs/security-certificates
+![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/330b5742-0db2-4372-adb0-c9baf9dc2e35)
+
 ## Menginstall Cloudflare di Ubuntu
 ## Membuat tunnels di cloudflare 
 Cloudflare Tunneling merujuk pada layanan yang disediakan oleh Cloudflare untuk menyediakan konektivitas yang aman dan andal antara server web atau aplikasi dan jaringan Cloudflare. Fitur ini dikenal dengan nama "Argo Tunnel".
-### link : https://somnathr.com/blog/install_cloudflared/
+link : https://somnathr.com/blog/install_cloudflared/
+## Menambah antisipasi serangan DDoS 
 ## Menambah di config.php file
 define ('WP_HOME','domainmu.com');
 define ('WP_SITEURL','domainmu.com');
