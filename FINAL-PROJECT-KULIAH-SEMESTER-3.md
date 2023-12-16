@@ -18,7 +18,7 @@ MariaDB adalah sistem manajemen basis data (Database Management System - DBMS) y
 MySQL Secure dapat merujuk pada beberapa hal, tergantung pada konteksnya. Secara umum, ini bisa merujuk pada tindakan atau proses untuk mengamankan instalasi MySQL database server, yang melibatkan mengatur konfigurasi, hak akses, dan mengimplementasikan praktik keamanan terbaik untuk melindungi data dan server.
 ## CMS Wordpress
 WordPress adalah CMS (Content Management System) yang populer dan open-source. CMS adalah perangkat lunak yang memungkinkan pengguna untuk membuat, mengelola, dan memperbarui konten pada situs web tanpa perlu memiliki pengetahuan mendalam tentang pengembangan web atau pemrograman. WordPress secara khusus dikembangkan untuk menyederhanakan proses pembuatan dan pemeliharaan situs web.
-### Untuk Langkah - langkah dapat di cek melalui link : https://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tchttps://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tc#1-overview
+Untuk Langkah - langkah dapat di cek melalui link : https://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tchttps://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tc#1-overview
 ## Membuat Web server tentang berita ter update klub Bayern Munich
 Link : https://web.bayernmunichfanclub.site/  (tapi tidak bisa diakses ke public dikarenakan belum di hosting)
 ## Pasang Domain
