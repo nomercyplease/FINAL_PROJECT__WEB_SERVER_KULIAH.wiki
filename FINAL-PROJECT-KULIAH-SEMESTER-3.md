@@ -21,6 +21,8 @@ WordPress adalah CMS (Content Management System) yang populer dan open-source. C
 ### Untuk Langkah - langkah dapat di cek melalui link : https://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tchttps://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tc#1-overview
 ## Membuat Web server tentang berita ter update klub Bayern Munich
 ## Pasang Domain
+Untuk Domain berlangganan di NiagaHoster 
+Link : https://www.niagahoster.co.id/
 ### Untuk Domain dapat didapatkan di link : https://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tchttps://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tc#1-overview
 ## Memasang SSL 
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/330b5742-0db2-4372-adb0-c9baf9dc2e35)
