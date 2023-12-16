@@ -20,6 +20,7 @@ MySQL Secure dapat merujuk pada beberapa hal, tergantung pada konteksnya. Secara
 WordPress adalah CMS (Content Management System) yang populer dan open-source. CMS adalah perangkat lunak yang memungkinkan pengguna untuk membuat, mengelola, dan memperbarui konten pada situs web tanpa perlu memiliki pengetahuan mendalam tentang pengembangan web atau pemrograman. WordPress secara khusus dikembangkan untuk menyederhanakan proses pembuatan dan pemeliharaan situs web.
 ### Untuk Langkah - langkah dapat di cek melalui link : https://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tchttps://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tc#1-overview
 ## Membuat Web server tentang berita ter update klub Bayern Munich
+Link : https://web.bayernmunichfanclub.site/  (tapi tidak bisa diakses ke public dikarenakan belum di hoosting)
 ## Pasang Domain
 Untuk Domain berlangganan di NiagaHoster 
 Link : https://www.niagahoster.co.id/
@@ -32,6 +33,8 @@ Link : https://www.niagahoster.co.id/
 Cloudflare Tunneling merujuk pada layanan yang disediakan oleh Cloudflare untuk menyediakan konektivitas yang aman dan andal antara server web atau aplikasi dan jaringan Cloudflare. Fitur ini dikenal dengan nama "Argo Tunnel".
 link : https://somnathr.com/blog/install_cloudflared/
 ## Menambah antisipasi serangan DDoS 
+![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/125c9627-36b4-4fc1-9efd-6f66b1db8715)
+
 ## Menambah di config.php file jika asset tidak terupload secara sempurna
 define ('WP_HOME','domainmu.com');
 define ('WP_SITEURL','domainmu.com');
