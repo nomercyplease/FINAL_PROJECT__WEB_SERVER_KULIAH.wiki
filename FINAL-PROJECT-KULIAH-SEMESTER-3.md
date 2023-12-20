@@ -2,42 +2,289 @@
 
 # **_Layanan yang disediakan_**
 
-## Installation Ubuntu Server
-Pengertian install web server dengan Ubuntu" secara umum merujuk pada proses menginstal perangkat lunak server web di sistem operasi Ubuntu. Web server adalah perangkat lunak yang bertanggung jawab untuk menangani permintaan HTTP dari klien (seperti browser web) dan mengirimkan halaman web yang diminta ke klien tersebut. Ubuntu adalah sistem operasi berbasis Linux yang sering digunakan sebagai platform server.
-## Create Web Server
-Web server adalah perangkat keras atau perangkat lunak yang menyediakan layanan hosting untuk situs web atau aplikasi web. Perangkat keras web server dapat berupa komputer fisik atau server yang diakses melalui internet, sementara perangkat lunak web server adalah aplikasi yang berjalan di server untuk menangani permintaan HTTP (Hypertext Transfer Protocol) dari klien, seperti browser web, dan memberikan respons dengan mengirimkan halaman web yang diminta.
-## Installation Apache2
-Instalasi Apache2 pada Ubuntu adalah langkah-langkah untuk menginstal server web Apache versi 2, yang merupakan salah satu server web open source yang paling populer dan banyak digunakan di dunia. Apache2 umumnya digunakan untuk menjalankan situs web statis dan dinamis.
-## Installation SSH Server
-SSH (Secure Shell) adalah protokol jaringan yang memungkinkan pertukaran data yang aman melalui saluran terenkripsi antara dua perangkat. Selain itu, "SSH Server" merujuk pada perangkat lunak server yang mendukung protokol SSH dan memungkinkan akses aman dari jarak jauh ke sistem atau mesin tersebut.
-## Installation PHP
-Instalasi PHP pada Ubuntu melibatkan langkah-langkah untuk menginstal interpreter PHP dan modul-modul pendukungnya, sehingga Anda dapat menjalankan skrip PHP di server web seperti Apache. PHP adalah bahasa pemrograman server-side yang sering digunakan untuk mengembangkan situs web dinamis.
-## Database Mariadb
-MariaDB adalah sistem manajemen basis data (Database Management System - DBMS) yang bersifat open source, berkembang sebagai cabang dari proyek MySQL. MariaDB dirancang sebagai pengganti MySQL setelah akuisisi MySQL oleh Oracle Corporation pada tahun 2009. MariaDB dikembangkan oleh komunitas open source dan dikembangkan secara independen dari MySQL
-## Installation Mysql Secure
-MySQL Secure dapat merujuk pada beberapa hal, tergantung pada konteksnya. Secara umum, ini bisa merujuk pada tindakan atau proses untuk mengamankan instalasi MySQL database server, yang melibatkan mengatur konfigurasi, hak akses, dan mengimplementasikan praktik keamanan terbaik untuk melindungi data dan server.
-## CMS Wordpress
-WordPress adalah CMS (Content Management System) yang populer dan open-source. CMS adalah perangkat lunak yang memungkinkan pengguna untuk membuat, mengelola, dan memperbarui konten pada situs web tanpa perlu memiliki pengetahuan mendalam tentang pengembangan web atau pemrograman. WordPress secara khusus dikembangkan untuk menyederhanakan proses pembuatan dan pemeliharaan situs web.
-Untuk Langkah - langkah dapat di cek melalui link : https://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tchttps://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tc#1-overview
-## Membuat Web server tentang berita ter update klub Bayern Munich
-Link : https://web.bayernmunichfanclub.site/  (tapi tidak bisa diakses ke public dikarenakan belum di hosting)
-## Pasang Domain
-Untuk Domain berlangganan di NiagaHoster 
-Link : https://www.niagahoster.co.id/
-### Untuk Domain dapat didapatkan di link : https://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tchttps://ubuntu-com.translate.goog/tutorials/install-and-configure-wordpress?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tc#1-overview
-## Memasang SSL 
+# **_Welcome to the FINAL PROJECT SISTEM PERTAHANAN JARINGAN SERVER KULIAH_**
+## LIST ANGGOTA
+* Rivaldo Oroh - 22.83.0762 
+* Riski Mardianto - 22.83.0771 
+* Muhammad Iqbal - 22.83.0775
+* Munif Aryaputra - 22.83.0787
+* Krisna Yogi Saputra - 22.83.0795
+* Arizka Wahyu Satria Anggara - 22.83.0802
+## Layanan yang disediakan
+* IP: 192.168.56.112
+* URL : web.bayernmunichfanclub.site
+* Terinstal Web Server (CMS WordPress).
+* Layanan dilindungi oleh UFW dan WAF untuk meningkatkan keamanan.
+* Monitoring Web Traffic menggunakan Cloudflare .
+* Penggunaan SSL Certificate pada layanan HTTP/Apache2 untuk mengamankan setiap halaman web. 
+* Penggunaan Domain pada layanan web untuk memastikan bahwa tidak ada dua situs web yang memiliki alamat domain yang sama.
+* Melakukan pengecekan saat mengakses web
+
+## Install PHP dan Apache
+
+````
+sudo apt update
+sudo apt install apache2 \
+                 ghostscript \
+                 libapache2-mod-php \
+                 mysql-server \
+                 php \
+                 php-bcmath \
+                 php-curl \
+                 php-imagick \
+                 php-intl \
+                 php-json \
+                 php-mbstring \
+                 php-mysql \
+                 php-xml \
+                 php-zip
+````
+
+## Install Wordpress
+
+````
+sudo mkdir -p /srv/www
+sudo chown www-data: /srv/www
+curl https://wordpress.org/latest.tar.gz | sudo -u www-data tar zx -C /srv/www
+````
+##Konfigurasi Apache untuk Wordpress
+
+Untuk membuat situs Apache untuk WordPress. 
+
+Buat /etc/apache2/sites-available/wordpress.confdengan baris berikut:
+
+````
+<VirtualHost *:80>
+    DocumentRoot /srv/www/wordpress
+    <Directory /srv/www/wordpress>
+        Options FollowSymLinks
+        AllowOverride Limit Options FileInfo
+        DirectoryIndex index.php
+        Require all granted
+    </Directory>
+    <Directory /srv/www/wordpress/wp-content>
+        Options FollowSymLinks
+        Require all granted
+    </Directory>
+</VirtualHost>
+````
+
+Aktifkan situs dengan
+
+````
+sudo a2ensite wordpress
+````
+
+Aktifkan penulisan ulang URL dengan:
+
+````
+sudo a2enmod rewrite
+````
+
+Nonaktifkan situs default “Berhasil” dengan:
+
+````
+sudo a2dissite 000-default
+````
+
+Terakhir, muat ulang Apache2 untuk menerapkan semua perubahan ini:
+
+````
+sudo service apache2 reload
+````
+
+Konfigurasi basis data
+
+Untuk mengkonfigurasi WordPress, kita perlu membuat database MySQL.
+
+````
+$ sudo mysql -u root
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 7
+Server version: 5.7.20-0ubuntu0.16.04.1 (Ubuntu)
+
+Copyright (c) 2000, 2017, Oracle and/or its affiliates. All rights reserved.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+mysql> CREATE DATABASE wordpress;
+Query OK, 1 row affected (0,00 sec)
+
+mysql> CREATE USER wordpress@localhost IDENTIFIED BY '<your-password>';
+Query OK, 1 row affected (0,00 sec)
+
+mysql> GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,DROP,ALTER
+    -> ON wordpress.*
+    -> TO wordpress@localhost;
+Query OK, 1 row affected (0,00 sec)
+
+mysql> FLUSH PRIVILEGES;
+Query OK, 1 row affected (0,00 sec)
+
+mysql> quit
+Bye
+````
+
+Aktifkan MySQL dengan:
+
+````
+sudo service mysql start
+````
+
+Konfigurasikan Wordpress untuk terhubung ke Database
+
+Konfigurasi database salin contoh file konfigurasi ke wp-config.php:
+
+````
+sudo -u www-data cp /srv/www/wordpress/wp-config-sample.php /srv/www/wordpress/wp-config.php
+````
+
+Atur database di file konfigurasi(jangan ganti database_name_here atau username_here) pada perintah dibawah ini. Ganti (<your-password> dengan kata sandi database anda):
+
+````
+sudo -u www-data sed -i 's/database_name_here/wordpress/' /srv/www/wordpress/wp-config.php
+sudo -u www-data sed -i 's/username_here/wordpress/' /srv/www/wordpress/wp-config.php
+sudo -u www-data sed -i 's/password_here/<your-password>/' /srv/www/wordpress/wp-config.php
+````
+
+Terakhir di terminal, buka file konfigurasi di nano atau text editor lainnya:
+
+````
+sudo -u www-data nano /srv/www/wordpress/wp-config.php
+````
+
+Temukan berikut ini 
+
+````
+define( 'AUTH_KEY',         'put your unique phrase here' );
+define( 'SECURE_AUTH_KEY',  'put your unique phrase here' );
+define( 'LOGGED_IN_KEY',    'put your unique phrase here' );
+define( 'NONCE_KEY',        'put your unique phrase here' );
+define( 'AUTH_SALT',        'put your unique phrase here' );
+define( 'SECURE_AUTH_SALT', 'put your unique phrase here' );
+define( 'LOGGED_IN_SALT',   'put your unique phrase here' );
+define( 'NONCE_SALT',       'put your unique phrase here' );
+````
+Hapus baris tersebut (ctrl+k akan menghapus satu baris setiap kali anda menekan sesuai urutannya) 
+
+Kemudian simpan 
+
+Konfigurasi Wordpress
+
+Buka http://localhost/ di browser anda. Anda akan dimintai judul situs baru Anda, nama pengguna, kata sandi, dan alamat email. Perhatikan bahwa nama pengguna dan kata sandi yang Anda pilih di sini adalah untuk WordPress, dan tidak memberikan akses ke bagian lain mana pun dari server Anda - pilih nama pengguna dan kata sandi yang berbeda dengan kredensial MySQL (database) Anda, yang kami konfigurasikan untuk penggunaan WordPress, dan berbeda dengan kredensial Anda untuk masuk ke desktop atau shell komputer atau server Anda. Anda dapat memilih apakah Anda ingin situs Anda terindeks oleh mesin pencari.
+
+
+![image](https://github.com/Xzhacts-Crew/yteamgank/assets/145346772/745523a5-55ce-4606-a711-7851bc9feb78)
+
+
+Anda sekarang dapat masuk di bawah http://localhost/wp-login.php. Di Dashboard WordPress, Anda akan melihat banyak ikon dan opsi.
+
+![image](https://github.com/Xzhacts-Crew/yteamgank/assets/145346772/6af8f1a8-b7c0-4a2e-a03f-6f212011574a)
+
+## Menambah di config.php file jika asset tidak terupload secara sempurna
+````
+define ('WP_HOME','domainmu.com')
+define ('WP_SITEURL','domainmu.com')
+````
+
+## Memungkinkan untuk SSH di Ubuntu
+Buka terminal dan Install openssh-server package:
+````
+sudo apt update
+sudo apt install openssh-server
+````
+
+Setelah instalasi selesai, layanan SSH akan mulai secara otomatis. Anda dapat memverifikasi bahwa SSH berjalan dengan mengetik:
+````
+sudo systemctl status ssh
+````
+
+Ubuntu dikirimkan dengan alat konfigurasi firewall yang disebut UFW. Jika firewall diaktifkan pada sistem Anda, pastikan untuk membuka port SSH:
+
+````
+sudo ufw allow ssh
+````
+
+## Untuk berlangganan Domain:
+
+Untuk domain bisa didapatkan di link:
+
+https://hpanel.hostinger.com/
+
+## Konfigurasi Tunnel di Cloudflare
+
+Buatlah tunnel di Cloudflare lalu untuk menghubungkan tunnel Anda ke Cloudflare, copy-paste salah satu perintah berikut ke jendela terminal.
+````
+curl -L --output cloudflared.deb https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64.deb && 
+
+sudo dpkg -i cloudflared.deb && 
+
+sudo cloudflared service install eyJhIjoiZmU5YmZhODZhMGU0NjBlY2FmMmE2NmRkZTdkMzM5MTciLCJ0IjoiZWU4ZGRmODUtNDNhMC00Y2EyLThlYzAtZTc5MjVjMDE3MmY4IiwicyI6Ik1UZzRNMll6TURRdE5USXdaUzAwTlRkbUxUbGtPRGt0TmprMFpERTFNVE5sTmpJNCJ9
+````
+## Secure Apache dengan Let's Encrypt
+Kita menggunakan Cerbot untuk mengotomatisasi pemasangan, pembaruan, dan manajemen sertifikat SSL/TLS dari Let's Encrypt.
+
+Step 1 Install Cerbot
+
+````
+sudo apt install certbot python3-certbot-apache
+````
+
+Step 2 Check Konfigurasi Apache Virtual Host
+
+````
+sudo nano /etc/apache2/sites-available/your_domain.conf
+
+sudo apache2ctl configtest
+
+sudo systemctl reload apache2
+
+````
+
+Step 3 Memperbolehkan HTTPS melalui Firewall
+
+````
+sudo ufw status
+
+sudo ufw allow 'Apache Full'
+
+sudo ufw delete allow 'Apache'
+
+sudo ufw status
+````
+
+Step 4 Mendapatkan SSL Sertifikat
+
+````
+sudo certbot --apache
+````
+
+Step 5 Verifikasi Certbot untuk perpanjangan otomatis
+
+````
+sudo systemctl status certbot.timer
+
+````
+
+## SSL Server Test
+Tes ini memberikan informasi terperinci tentang konfigurasi keamanan server dan sertifikat SSL/TLS yang digunakan oleh server.
+
+https://www.ssllabs.com/ssltest/
+
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/330b5742-0db2-4372-adb0-c9baf9dc2e35)
 
-## Menginstall Cloudflare di Ubuntu
-## Membuat tunnels di cloudflare 
-Cloudflare Tunneling merujuk pada layanan yang disediakan oleh Cloudflare untuk menyediakan konektivitas yang aman dan andal antara server web atau aplikasi dan jaringan Cloudflare. Fitur ini dikenal dengan nama "Argo Tunnel".
-link : https://somnathr.com/blog/install_cloudflared/
 ## Menambah antisipasi serangan DDoS 
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/125c9627-36b4-4fc1-9efd-6f66b1db8715)
 
-## Menambah di config.php file jika asset tidak terupload secara sempurna
-define ('WP_HOME','domainmu.com');
-define ('WP_SITEURL','domainmu.com');
+### Memberikan WAF Rule di Cloudflare untuk mencegah terkena hack
+![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/febd7bf1-fc5b-4bb8-83fe-3750a04d1231)
+Web akan ter blocking jika di akses
+![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/e77c32ec-b61f-4b7b-b4a8-aee2f3d6ee4e)
+
 
 ### Tampilan Web 
 Untuk tampilan home berisi berita - berita ter update
@@ -47,10 +294,8 @@ Untuk tampilan List Players berisi pemain - pemain yang ada di klub
 Untuk tampilan fixture berisi match yang pernah atau akan ada
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/70bccfb2-98e4-4be3-b56d-bfea0a36051c)
 
-### Memberikan WAF Rule di Cloudflare untuk mencegah terkena hack
-![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/febd7bf1-fc5b-4bb8-83fe-3750a04d1231)
-Web akan ter blocking jika di akses
-![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/e77c32ec-b61f-4b7b-b4a8-aee2f3d6ee4e)
+
+
 
 
 
