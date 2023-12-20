@@ -47,7 +47,7 @@ Untuk tampilan List Players berisi pemain - pemain yang ada di klub
 Untuk tampilan fixture berisi match yang pernah atau akan ada
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/70bccfb2-98e4-4be3-b56d-bfea0a36051c)
 
-###Memberikan WAF Rule di Cloudflare untuk mencegah terkena hack
+### Memberikan WAF Rule di Cloudflare untuk mencegah terkena hack
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/febd7bf1-fc5b-4bb8-83fe-3750a04d1231)
 Web akan ter blocking jika di akses
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/e77c32ec-b61f-4b7b-b4a8-aee2f3d6ee4e)
