@@ -3,14 +3,10 @@
 # **_Layanan yang disediakan_**
 
 # **_Welcome to the FINAL PROJECT SISTEM PERTAHANAN JARINGAN SERVER KULIAH_**
-## LIST ANGGOTA
-* Rivaldo Oroh - 22.83.0762 
-* Riski Mardianto - 22.83.0771 
-* Muhammad Iqbal - 22.83.0775
-* Munif Aryaputra - 22.83.0787
-* Krisna Yogi Saputra - 22.83.0795
-* Arizka Wahyu Satria Anggara - 22.83.0802
+# **_Welcome to the FINAL PROJECT SISTEM PERTAHANAN JARINGAN SERVER KULIAH_**
+
 ## Layanan yang disediakan
+
 * IP: 192.168.56.112
 * URL : web.bayernmunichfanclub.site
 * Terinstal Web Server (CMS WordPress).
@@ -47,7 +43,7 @@ sudo mkdir -p /srv/www
 sudo chown www-data: /srv/www
 curl https://wordpress.org/latest.tar.gz | sudo -u www-data tar zx -C /srv/www
 ````
-##Konfigurasi Apache untuk Wordpress
+## Konfigurasi Apache untuk Wordpress
 
 Untuk membuat situs Apache untuk WordPress. 
 
@@ -93,7 +89,7 @@ Terakhir, muat ulang Apache2 untuk menerapkan semua perubahan ini:
 sudo service apache2 reload
 ````
 
-Konfigurasi basis data
+## Konfigurasi basis data
 
 Untuk mengkonfigurasi WordPress, kita perlu membuat database MySQL.
 
@@ -135,7 +131,7 @@ Aktifkan MySQL dengan:
 sudo service mysql start
 ````
 
-Konfigurasikan Wordpress untuk terhubung ke Database
+## Konfigurasikan Wordpress untuk terhubung ke Database
 
 Konfigurasi database salin contoh file konfigurasi ke wp-config.php:
 
@@ -173,7 +169,7 @@ Hapus baris tersebut (ctrl+k akan menghapus satu baris setiap kali anda menekan 
 
 Kemudian simpan 
 
-Konfigurasi Wordpress
+## Konfigurasi Wordpress
 
 Buka http://localhost/ di browser anda. Anda akan dimintai judul situs baru Anda, nama pengguna, kata sandi, dan alamat email. Perhatikan bahwa nama pengguna dan kata sandi yang Anda pilih di sini adalah untuk WordPress, dan tidak memberikan akses ke bagian lain mana pun dari server Anda - pilih nama pengguna dan kata sandi yang berbeda dengan kredensial MySQL (database) Anda, yang kami konfigurasikan untuk penggunaan WordPress, dan berbeda dengan kredensial Anda untuk masuk ke desktop atau shell komputer atau server Anda. Anda dapat memilih apakah Anda ingin situs Anda terindeks oleh mesin pencari.
 
@@ -226,9 +222,9 @@ sudo dpkg -i cloudflared.deb &&
 sudo cloudflared service install eyJhIjoiZmU5YmZhODZhMGU0NjBlY2FmMmE2NmRkZTdkMzM5MTciLCJ0IjoiZWU4ZGRmODUtNDNhMC00Y2EyLThlYzAtZTc5MjVjMDE3MmY4IiwicyI6Ik1UZzRNMll6TURRdE5USXdaUzAwTlRkbUxUbGtPRGt0TmprMFpERTFNVE5sTmpJNCJ9
 ````
 ## Secure Apache dengan Let's Encrypt
-Kita menggunakan Cerbot untuk mengotomatisasi pemasangan, pembaruan, dan manajemen sertifikat SSL/TLS dari Let's Encrypt.
+Kita menggunakan Certbot untuk mengotomatisasi pemasangan, pembaruan, dan manajemen sertifikat SSL/TLS dari Let's Encrypt.
 
-Step 1 Install Cerbot
+Step 1 Install Certbot
 
 ````
 sudo apt install certbot python3-certbot-apache
@@ -278,20 +274,90 @@ https://www.ssllabs.com/ssltest/
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/330b5742-0db2-4372-adb0-c9baf9dc2e35)
 
 ## Menambah antisipasi serangan DDoS 
+
+Fitur "Under Attack Mode" bekerja dengan cara memeriksa setiap permintaan yang datang ke situs web dan menyaringnya untuk memastikan bahwa itu bukan bagian dari serangan. Jika ada indikasi serangan, misalnya, jika terjadi lonjakan lalu lintas yang tidak wajar, Cloudflare akan menempatkan situs web dalam mode pertahanan dan memicu mekanisme keamanan tambahan.
+
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/125c9627-36b4-4fc1-9efd-6f66b1db8715)
 
-### Memberikan WAF Rule di Cloudflare untuk mencegah terkena hack
-![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/febd7bf1-fc5b-4bb8-83fe-3750a04d1231)
+## Memberikan WAF Rule di Cloudflare
+
+Untuk meningkatkan keamanan aplikasi web mereka dan melindungi dari berbagai jenis serangan, termasuk serangan SQL injection, cross-site scripting (XSS), akses ke halam WP-login.php atau WP-admin dan sebagainya.
+
+![image](https://github.com/Xzhacts-Crew/yteamgank/assets/145346772/a6ecf6b4-d570-4292-9c1d-b50d09fe74ee)
+
+
+![image](https://github.com/Xzhacts-Crew/yteamgank/assets/145346772/dde09935-59bc-4a16-8326-9c12ecb7f8f6)
+
 Web akan ter blocking jika di akses
+
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/e77c32ec-b61f-4b7b-b4a8-aee2f3d6ee4e)
 
+## Install Nmap
 
-### Tampilan Web 
+Nmap merupakan kependekan dari "Network Mapper" yang berbasis open souce yang digunakan untuk melakukan pemindaian mencakup identifikasi perangkat, alamat IP, dan port yang terbuka.
+
+Step 1 Install Nmap
+
+````
+sudo apt-get install nmap
+````
+
+Step 2 Verifikasi Nmap yang ter install
+
+````
+nmap --version
+````
+
+## Install Htop dengan APT
+
+Htop dapat membantu dalam memantau penggunaan CPU, memori, dan sumber daya lainnya oleh proses pada sistem. Dengan memahami penggunaan sumber daya, administrator dapat mendeteksi perilaku yang tidak biasa atau aktivitas yang mencurigakan.
+
+Step 1 tambahkan Htop PPA ke system:
+
+````
+sudo add-apt-repository ppa:gaod/htop -y
+````
+
+Step 2 update system package list:
+
+````
+sudo apt update
+````
+
+Step 3 Install Htop 
+
+````
+sudo apt install htop
+````
+Monitoring penggunaan CPU, Memori, dan dll untuk penggunaan mirip dengan Task Manager
+
+![image](https://github.com/Xzhacts-Crew/yteamgank/assets/145346772/98909ab4-350b-4c3b-806a-6506aee182f7)
+
+## Ubah SSH Port
+
+Mengubah port default SSH (Secure Shell) dari 22 ke port lain adalah salah satu langkah umum yang diambil untuk meningkatkan keamanan server.
+
+Ubah yang ada di /etc/ssh/sshd_config, lalu ubah seperti dibawah sesuaikan port yang ingin anda gunakan:
+
+````
+Port ( Ubah lah port yang tidak digunakan, bisa cek di link: https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers )
+#AddressFamily any
+#ListenAddress 0.0.0.0
+#ListenAddress ::
+````
+
+## Tampilan Web 
+
 Untuk tampilan home berisi berita - berita ter update
+
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/75fa1219-2fb2-49ce-bcda-6309a5c29d25)
+
 Untuk tampilan List Players berisi pemain - pemain yang ada di klub
+
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/42809307-750b-49a8-bab1-9e306245fd4c)
+
 Untuk tampilan fixture berisi match yang pernah atau akan ada
+
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/70bccfb2-98e4-4be3-b56d-bfea0a36051c)
 
 
