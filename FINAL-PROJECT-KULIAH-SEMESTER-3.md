@@ -9,7 +9,12 @@
 * Monitoring Web Traffic menggunakan Cloudflare .
 * Penggunaan SSL Certificate pada layanan HTTP/Apache2 untuk mengamankan setiap halaman web. 
 * Penggunaan Domain pada layanan web untuk memastikan bahwa tidak ada dua situs web yang memiliki alamat domain yang sama.
-* Melakukan pengecekan saat mengakses web
+* Melakukan pengecekan saat mengakses web.
+* Mengubah Port SSH default.
+* Menambah antisipasi serangan DDOS.
+* Menginstall Nmap untuk pemindaian perangkat, IP Address, dan Port.
+* Menginstall Htop untuk memantau sumber daya yang ada di sistem.
+
 
 ## Install PHP dan Apache
 
