@@ -2,11 +2,6 @@
 
 # **_Layanan yang disediakan_**
 
-# **_Welcome to the FINAL PROJECT SISTEM PERTAHANAN JARINGAN SERVER KULIAH_**
-# **_Welcome to the FINAL PROJECT SISTEM PERTAHANAN JARINGAN SERVER KULIAH_**
-
-## Layanan yang disediakan
-
 * IP: 192.168.56.112
 * URL : web.bayernmunichfanclub.site
 * Terinstal Web Server (CMS WordPress).
